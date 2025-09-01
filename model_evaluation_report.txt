@@ -1,0 +1,90 @@
+======================================================================
+SMART FOOTBALL SELECTION ASSISTANT - COMPREHENSIVE MODEL REPORT
+======================================================================
+
+MODEL PERFORMANCE SUMMARY
+------------------------------
+Logistic Regression Overall Accuracy: 0.9886 (98.86%)
+Random Forest Overall Accuracy: 0.9914 (99.14%)
+
+FEATURE IMPORTANCE ANALYSIS (RANDOM FOREST)
+---------------------------------------------
+Features ranked by importance:
+ 1. Assists         - 0.3076 (30.8%)
+ 2. Goals           - 0.2373 (23.7%)
+ 3. Pass Accuracy   - 0.1767 (17.7%)
+ 4. Saves           - 0.1502 (15.0%)
+ 5. Matches         - 0.0948 (9.5%)
+ 6. Tackles         - 0.0335 (3.4%)
+
+Interpretation:
+- Higher values indicate features that are more important for making predictions
+- Random Forest uses these features to split nodes in decision trees
+- Features with higher importance have more influence on player selection
+
+COEFFICIENT ANALYSIS (LOGISTIC REGRESSION)
+---------------------------------------------
+Features ranked by absolute coefficient value:
+ 1. Matches         - -3.3136 (Negative impact)
+ 2. Assists         - +2.9655 (Positive impact)
+ 3. Goals           - +1.8290 (Positive impact)
+ 4. Saves           - +1.5075 (Positive impact)
+ 5. Pass Accuracy   - +0.5462 (Positive impact)
+ 6. Tackles         - -0.0024 (Negative impact)
+
+Interpretation:
+- Positive coefficients increase the probability of selection
+- Negative coefficients decrease the probability of selection
+- Larger absolute values indicate stronger influence on selection probability
+
+DETAILED METRICS
+--------------------
+Logistic Regression:
+  Precision: 0.9886
+  Recall: 0.9886
+  F1-Score: 0.9886
+  ROC AUC: 0.9998
+
+Random Forest:
+  Precision: 0.9915
+  Recall: 0.9914
+  F1-Score: 0.9914
+  ROC AUC: 0.9987
+
+CLASSIFICATION REPORTS
+-------------------------
+Logistic Regression:
+              precision    recall  f1-score   support
+
+Not Selected       0.99      0.98      0.99       140
+    Selected       0.99      1.00      0.99       210
+
+    accuracy                           0.99       350
+   macro avg       0.99      0.99      0.99       350
+weighted avg       0.99      0.99      0.99       350
+
+Random Forest:
+              precision    recall  f1-score   support
+
+Not Selected       0.99      0.99      0.99       140
+    Selected       1.00      0.99      0.99       210
+
+    accuracy                           0.99       350
+   macro avg       0.99      0.99      0.99       350
+weighted avg       0.99      0.99      0.99       350
+
+======================================================================
+INSIGHTS FOR FOOTBALL SELECTION
+======================================================================
+🏆 Most Important Feature (Random Forest): Assists
+🎯 Strongest Predictor (Logistic Regression): Matches
+
+📊 Model Recommendation:
+Random Forest shows slightly better accuracy for your data.
+Both models show excellent performance (>98% accuracy) and very high ROC AUC scores (>99%).
+This indicates your models are highly effective at distinguishing between
+players who should be selected vs. not selected.
+
+======================================================================
+Report generated successfully with feature analysis!
+======================================================================
